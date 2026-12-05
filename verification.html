@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoonHub | ID Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="purchase-page">
+    <main class="purchase-shell">
+        <a class="back-link" href="index.html">&larr; Back to dashboard</a>
+        <section class="purchase-card">
+            <p class="eyebrow">MoonHub services</p>
+            <h1>Verify identity</h1>
+            <p class="purchase-intro">Submit your details for a demo verification request. Never enter sensitive identity data into an untrusted site.</p>
+            <form class="service-form" data-service="ID Verification" data-kind="verification" novalidate>
+                <label for="verification-type">Verification type</label>
+                <select id="verification-type" name="verificationType" required><option value="">Select type</option><option>NIN</option><option>BVN</option></select>
+                <label for="verification-number">Reference number</label>
+                <input id="verification-number" name="reference" type="text" inputmode="numeric" placeholder="Enter reference number" required>
+                <label for="verification-email">Email address</label>
+                <input id="verification-email" name="email" type="email" placeholder="you@example.com" required>
+                <p class="purchase-error" data-error role="alert"></p>
+                <button class="purchase-button" type="submit">Submit request</button>
+                <p class="purchase-success" data-success role="status"></p>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

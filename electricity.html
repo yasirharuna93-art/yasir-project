@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoonHub | Electricity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="purchase-page">
+    <main class="purchase-shell">
+        <a class="back-link" href="index.html">&larr; Back to dashboard</a>
+        <section class="purchase-card">
+            <p class="eyebrow">MoonHub services</p>
+            <h1>Pay electricity</h1>
+            <p class="purchase-intro">Enter your meter details to start a utility payment.</p>
+            <form class="service-form" data-service="Electricity" data-kind="electricity" novalidate>
+                <label for="disco">Distribution company</label>
+                <select id="disco" name="disco" required><option value="">Select company</option><option>IKEDC</option><option>EKEDC</option><option>JED</option><option>KAEDCO</option><option>IBEDC</option></select>
+                <label for="meter-type">Meter type</label>
+                <select id="meter-type" name="meterType" required><option value="">Select meter type</option><option>Prepaid</option><option>Postpaid</option></select>
+                <label for="meter-number">Meter number</label>
+                <input id="meter-number" name="meter" type="text" inputmode="numeric" placeholder="Enter meter number" required>
+                <label for="electricity-amount">Amount</label>
+                <input id="electricity-amount" name="amount" type="number" min="500" step="100" placeholder="Enter amount" required>
+                <p class="purchase-error" data-error role="alert"></p>
+                <button class="purchase-button" type="submit">Continue payment</button>
+                <p class="purchase-success" data-success role="status"></p>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

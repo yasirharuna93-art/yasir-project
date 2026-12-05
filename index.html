@@ -3,10 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>MoonHub | Home</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<h1>hello world</h1>
-<p>I'm learning html.</p>
+<body class="home-page">
+    <main class="home-shell">
+        <nav class="home-nav" aria-label="Main navigation">
+            <a class="home-brand" href="index.html"><span>m</span> moonhub</a>
+            <div class="home-nav-links">
+                <a class="nav-current" href="index.html">Overview</a>
+                <a href="more.html">Services</a>
+                <a href="login-signup">Account</a>
+            </div>
+            <a class="profile-chip" href="login-signup"><span>YH</span> Yaseer <b>↗</b></a>
+        </nav>
+
+        <section class="home-hero">
+            <div class="hero-copy">
+                <p class="home-kicker">Your everyday essentials</p>
+                <h1>Everything connected.<br><em>Nothing complicated.</em></h1>
+                <p class="hero-description">Buy data, top up airtime, settle bills and keep your digital life moving from one simple space.</p>
+                <div class="hero-actions">
+                    <a class="primary-action" href="data.html">Start with data <span>↗</span></a>
+                    <button class="text-action" id="view-services" type="button">Explore services <span>↓</span></button>
+                </div>
+            </div>
+            <div class="hero-orbit" aria-hidden="true"><div class="orbit-ring"></div><div class="orbit-core">M</div><span class="orbit-dot dot-one"></span><span class="orbit-dot dot-two"></span></div>
+        </section>
+
+        <section class="home-overview" aria-label="Account overview">
+            <div class="overview-heading"><div><p class="home-kicker">At a glance</p><h2>Your MoonHub today</h2></div><button class="refresh-button" id="refresh-button" type="button">Refresh <span>↻</span></button></div>
+            <div class="overview-grid">
+                <article class="balance-panel"><div class="panel-label"><span class="panel-symbol">₦</span><span>Available balance</span><button id="balance-toggle" type="button" aria-label="Hide balance">◉</button></div><div class="balance-row"><strong>₦20.60</strong></div><button class="fund-button" id="fund-button" type="button">Add funds <span>+</span></button></article>
+                <article class="quick-panel"><p class="panel-label">Quick actions</p><div class="quick-actions"><a href="data.html"><span>⌁</span>Buy data</a><a href="airtime.html"><span>◌</span>Buy airtime</a><button id="copy-quick-account" type="button"><span>▣</span>Copy account</button><a href="electricity.html"><span>ϟ</span>Pay bills</a></div></article>
+            </div>
+        </section>
+
+        <section class="services-section" id="services-section">
+            <div class="section-heading"><div><p class="home-kicker">Ways to stay powered</p><h2>Explore services</h2></div><a href="more.html">View all <span>↗</span></a></div>
+            <div class="service-directory">
+                <a class="directory-card data-card" href="data.html"><span class="directory-icon">⌁</span><span><strong>Data bundles</strong><small>Fast plans for every network</small></span><b>↗</b></a>
+                <a class="directory-card airtime-card" href="airtime.html"><span class="directory-icon">◌</span><span><strong>Airtime</strong><small>Top up in a few taps</small></span><b>↗</b></a>
+                <a class="directory-card bills-card" href="electricity.html"><span class="directory-icon">ϟ</span><span><strong>Electricity</strong><small>Keep your lights on</small></span><b>↗</b></a>
+                <a class="directory-card verify-card" href="verification.html"><span class="directory-icon">✓</span><span><strong>Verify identity</strong><small>NIN and BVN requests</small></span><b>↗</b></a>
+            </div>
+        </section>
+
+        <section class="activity-panel"><div class="section-heading"><div><p class="home-kicker">Your trail</p><h2>Recent activity</h2></div><a class="history-link" href="#">See history <span>↗</span></a></div><div id="activity-list"><p class="empty-activity">No activity yet. Your completed demo orders will appear here.</p></div></section>
+
+        <footer class="home-footer"><span>moonhub</span><span>Simple tools for staying connected.</span><a href="login-signup">Sign in / Create account</a></footer>
+    </main>
+    <script src="script.js"></script>
 </body>
 </html>

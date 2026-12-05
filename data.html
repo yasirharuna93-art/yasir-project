@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoonHub | Buy Data</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="purchase-page">
+    <main class="purchase-shell">
+        <a class="back-link" href="index.html">&larr; Back to dashboard</a>
+        <section class="purchase-card">
+            <p class="eyebrow">MoonHub services</p>
+                <h1>Buy data</h1>
+            <p class="purchase-intro">Choose a network and plan. Your demo order will be recorded in Wallet History.</p>
+            <form id="data-form" novalidate>
+                <label for="network">Network</label>
+                <select id="network" name="network" required>
+                    <option value="">Select network</option>
+                    <option value="MTN">MTN</option>
+                    <option value="GLO">GLO</option>
+                    <option value="AIRTEL">Airtel</option>
+                </select>
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" inputmode="numeric" placeholder="08012345678" required>
+                <label for="dataType">Data plan</label>
+                <select id="dataType" name="dataType" required>
+                    <option value="">Select a plan</option>
+                    <option value="500MB - N150">500MB - N150</option>
+                    <option value="1GB - N300">1GB - N300</option>
+                    <option value="2GB - N600">2GB - N600</option>
+                    <option value="5GB - N1200">5GB - N1200</option>
+                </select>
+                <p class="purchase-error" id="data-error" role="alert"></p>
+                <button class="purchase-button" type="submit">Continue purchase</button>
+                <p class="purchase-success" id="data-success" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

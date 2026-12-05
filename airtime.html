@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoonHub | Buy Airtime</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="purchase-page">
+    <main class="purchase-shell">
+        <a class="back-link" href="index.html">&larr; Back to dashboard</a>
+        <section class="purchase-card">
+            <p class="eyebrow">MoonHub services</p>
+            <h1>Buy airtime</h1>
+            <p class="purchase-intro">Top up any Nigerian phone number. This demo order will be saved locally.</p>
+            <form class="service-form" data-service="Airtime" data-kind="airtime" novalidate>
+                <label for="airtime-network">Network</label>
+                <select id="airtime-network" name="network" required><option value="">Select network</option><option>MTN</option><option>GLO</option><option>Airtel</option><option>9mobile</option></select>
+                <label for="airtime-phone">Phone number</label>
+                <input id="airtime-phone" name="phone" type="tel" inputmode="numeric" placeholder="08012345678" required>
+                <label for="airtime-amount">Amount</label>
+                <input id="airtime-amount" name="amount" type="number" min="50" step="50" placeholder="Enter amount" required>
+                <p class="purchase-error" data-error role="alert"></p>
+                <button class="purchase-button" type="submit">Continue purchase</button>
+                <p class="purchase-success" data-success role="status"></p>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
